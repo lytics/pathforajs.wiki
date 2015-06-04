@@ -1,0 +1,1 @@
+User can specify custom javascript code which will be executed on cancel or confirm action.
