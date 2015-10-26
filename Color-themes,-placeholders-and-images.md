@@ -36,7 +36,7 @@ var w4 = new pathfora.Message({
    id: 'default-widget'
 });
 
-pathfora.initializeWidgets([w1,w2,w3, w4]);
+pathfora.initializeWidgets([w1,w2,w3,w4]);
 ```
 
 Instead of editing colors from the config object, one can also target css classes for changing it, keeping in mind that “colors” property should be empty in this case (otherwise it would override style property of DOM elements)
@@ -47,10 +47,10 @@ Form and subscription widgets also have editable placeholders values:
 Form:
 ```javascript
 placeholders: {
-    name: “Name”,
-    title: “Title”,
-    email: “Email”,
-    message: “Message”
+    name: "Name",
+    title: "Title",
+    email: "Email",
+    message: "Message"
 }
 ```
 
@@ -59,4 +59,11 @@ Email:
 placeholders: {
     email: "Email"
 }
+```
+
+All widgets have an option to add an image to the description:
+```javascript
+...
+image: "myimage.jpg",
+...
 ```
