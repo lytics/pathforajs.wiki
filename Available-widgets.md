@@ -73,7 +73,7 @@ var promoWidget = new pathfora.Message({
   
 #### Full configuration
   ```javascript
-  var promoWidget = new Pathfora.Form({
+  var promoWidget = new pathfora.Form({
       id: "form-widget",
       className: "my-class",
       layout: "folding", // modal, slideout
@@ -81,7 +81,7 @@ var promoWidget = new pathfora.Message({
       theme: "custom", // default, light, dark
       colors: {
           background: '#ddd',
-          header: "#333"
+          header: "#333",
           text: "#333",
           close: "#999",
           actionText: "#333",
@@ -90,24 +90,21 @@ var promoWidget = new pathfora.Message({
       },
       nameField: true,
       titleField: false,
-      message: "", //overridden by messages object; either object with specyfic user types or single message
-      messages: {
-          header: "Welcome on my page",
-          message: "Example message",
-          button: "Sign up",
-      },
+      header: "Welcome to my page",
+      msg: "Example message",
+      okMessage: "Sign up",
       placeholders: {
-          name: "",
-          email: "",
-          title: "",
-          message: "",
+          name: "Name Here",
+          email: "Email Here",
+          title: "Title Here",
+          message: "Message Here",
       },
       displayConditions: {
           showOnInit: true, // if widget should be shown out immediately
           showDelay: 5, // [s] time after which widget should be displayed. overrides showOnInit,
           hideAfter: 0, // [s] how long widget should be on screen before hiding. 0 = no autohide timeout.
-          displayWhenElementVisible: <element_id> // tracks page for element, and displays widget when element
-          scrollPercentageToDisplay: <0-100> // displays widget when user is on percent value
+          displayWhenElementVisible: "", // tracks page for element, and displays widget when element
+          scrollPercentageToDisplay: "" // displays widget when user is on percent value
       }
   });
   ```
