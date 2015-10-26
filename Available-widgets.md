@@ -8,16 +8,16 @@ Currently Pathfora has 3 widget types available - Message, Subscription and Form
 #### Minimum configuration
 
   ```javascript
-  var defaultPromo = new Pathfora.Message({
+  var defaultPromo = new pathfora.Message({
           layout: "modal",
-          message: "Welcome to our website"
+          msg: "Welcome to our website"
       }
   );
   ```
   
 #### Full configuration
   ```javascript
-  var promoWidget = new Pathfora.Message({
+var promoWidget = new pathfora.Message({
       id: "promo-widget",
       className: "my-class",
       layout: "slideout", // modal, bar, button, inline
@@ -27,39 +27,32 @@ Currently Pathfora has 3 widget types available - Message, Subscription and Form
       iconClass: "pathfora-default",
       theme: "custom",  // default, light, dark
       colors: {
-          background: '#ddd',
-          header: "#333"
-          text: "#333",
+          background: '#000',
+          header: "#fff",
+          text: "#fff",
           close: "#999",
           actionText: "#333",
           actionBackground: "#eee",
           cancelText: "#333",
           cancelBackground: "#eee"
       },
-      message: "", //overridden by messages object; either object with specyfic user types or single message
-      messages: {
-          newcomer: {
-              header: "Welcome on my page",
-              message: "Example message",
-              actionButton: "Got it",
-              cancelButton: "Not yet"
-          },
-          commonUser: "",
-          subscriber: ""
-      },
-      actions: {
-          newcomer: action1,
-          commonUser: action2,
-          subscriber: action3
+      msg: "Example message", 
+      header: "Welcome on my page",
+      message: "Example message",
+      okMessage: "Got it",
+      cancelMessage: "Not yet",
+      confirmAction: {
+        name: "Confirm Action",
+        callback: function() { alert("Confirm button clicked") }
       },
       displayConditions: {
           showOnInit: true, // if widget should be shown out immediately
-          showDelay: 5, // [s] time after which widget should be displayed. overrides showOnInit,
+          showDelay: 0, // [s] time after which widget should be displayed. overrides showOnInit,
           hideAfter: 0, // [s] how long widget should be on screen before hiding. 0 = no autohide timeout.
-          displayWhenElementVisible: <element_id>, // tracks page for element, and displays widget when element
-          scrollPercentageToDisplay: <0-100> // displays widget when user is on percent value
+          displayWhenElementVisible: "", // tracks page for element, and displays widget when element is visible
+          scrollPercentageToDisplay: "" // displays widget when user is on percent value of scrolling
       },
-      
+
       //other params to be specified
   });
   ```
@@ -71,8 +64,9 @@ Currently Pathfora has 3 widget types available - Message, Subscription and Form
 #### Minimum configuration
 
   ```javascript
-  var defaultPromo = new Pathfora.Form({
+  var defaultPromo = new pathfora.Form({
           layout: "modal",
+          msg: "Welcome!"
       }
   );
   ```
@@ -125,45 +119,43 @@ Currently Pathfora has 3 widget types available - Message, Subscription and Form
 #### Minimum configuration
 
   ```javascript
-  var defaultPromo = new Pathfora.Subscription({
+  var defaultPromo = new pathfora.Subscription({
           layout: "modal",
+          msg: "Subscribe!"
       }
   );
   ```
   
 #### Full configuration
   ```javascript
-  var promoWidget = new Pathfora.Subscription({
+  var promoWidget = new pathfora.Subscription({
       id: "subscription-widget",
       className: "my-class",
       layout: "folding", // modal, slideout, bar
-      // position: "bottom-left" - used only when bar layout is chosen
+      position: "bottom-left",
       variant: "A", // left, right, bottom-right, top-left, top-right,
       theme: "custom", // default, light, dark
       colors: {
           background: '#ddd',
-          header: "#333"
+          header: "#333",
           text: "#333",
           close: "#999",
           actionText: "#333",
           actionBackground: "#eee",
           fieldBackground: "#fefefe"
       },
-      nameField: true,
-      titleField: false,
-      message: "", //overridden by messages object
-      messages: {
-          header: "Signup for newsletter",
-          message: "to get latest info",
-          button: "Send",
-          placeholder: ""
+      header: "Signup for newsletter",
+      msg: "to get latest info",
+      okMessage: "Submit",
+      placeholders: {
+        email: "Email Here"
       },
       displayConditions: {
           showOnInit: true, // if widget should be shown out immediately
           showDelay: 5, // [s] time after which widget should be displayed. overrides showOnInit,
           hideAfter: 0, // [s] how long widget should be on screen before hiding. 0 = no autohide timeout.
-          displayWhenElementVisible: <element_id> // tracks page for element, and displays widget when element
-          scrollPercentageToDisplay: <0-100> // displays widget when user is on percent value
+          displayWhenElementVisible: "", // tracks page for element, and displays widget when element
+          scrollPercentageToDisplay: "" // displays widget when user is on percent value
       }
   });
   ```
