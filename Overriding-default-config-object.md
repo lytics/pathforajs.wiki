@@ -5,73 +5,69 @@ Full configuration object:
 
 ```javascript
 var config = {
-   className: "pathfora" //all widgets will have this class
-   theme: "default",  // light, dark, custom
-   colors: {  // only when custom theme is chosen
-       background: '#ddd',
-       header: "#333"
-       text: "#333",
-       close: "#999",
-       actionText: "#333",
-       actionBackground: "#eee",
-       cancelText: "#333",
-       cancelBackground: "#eee"
-   },
-   displayConditions: {
-       showOnInit: false, // if widget should be shown out immediately
-       showDelay: 0, // [s] time after which widget should be displayed. overrides showOnInit,
-       hideAfter: 0, // [s] how long widget should be on screen before hiding. 0 = no autohide timeout.
-       displayWhenElementVisible: '' // tracks page for element, and displays widget when element
-       scrollPercentageToDisplay: 0 // displays widget when user passes this percent value
-   },
-   message: {
-       layout: "modal", // bar, slideout, button, inline
-       position: "",
-       variant: "a",
-       cancelButton: true,
-   },
-   subscription: {
-       layout: "modal", // modal, bar, button, inline
-       position: "",
-       variant: "a",
-       placeholder: "Email"
-   },
-   form: {
-       layout: "modal", // modal, bar, button, inline
-       position: "",
-       variant: "a",
-       nameField: true,
-       titleField: false,
-       placeholders: {
-           name: "Name",
-           title: "Title",
-           email: "Email",
-           message: "Message"
-     }
-   }
-});
+  generic: {
+    className: "pathfora",
+    header: "Welcome!",
+    theme: "custom",
+    colors: {
+      background: '#000',
+      header: "#fff",
+      text: "#fff",
+      close: "#888",
+      actionText: "#000",
+      actionBackground: "#fff",
+      cancelText: "#000",
+      cancelBackground: "#fff"
+    },
+    displayConditions: {
+      showOnInit: true,
+      showDelay: 0,
+      hideAfter: 20,
+      displayWhenElementVisible: '',
+      scrollPercentageToDisplay: 0
+    }
+  },
+  message: {
+    layout: "modal", // bar, slideout, button, inline
+    variant: "A",
+    cancelButton: true,
+  },
+  subscription: {
+    layout: "slideout", // modal, bar, button, inline
+    variant: "A",
+    placeholder: "Your Email"
+  },
+  form: {
+    layout: "folding", // modal, bar, button, inline
+    variant: "A",
+    position: "left",
+    nameField: true,
+    titleField: false,
+    placeholders: {
+      name: "Your Name",
+      title: "Your Title",
+      email: "Your Email",
+      message: "Your Message"
+    }
+  }
+};
 ```
 
 Example usage:
 ```javascript
 var message1 = new pathfora.Message({
    msg: "Example widget",
-   layout: 'modal'
 });
 
-var message2 = new pathfora.Message({
+var message2 = new pathfora.Subscription({
    msg: "Example widget",
-   layout: 'modal'
+});
+
+var message3 = new pathfora.Form({
+   msg: "Example widget",
 });
 
 var lyticsId = 1234;
 
-var config = {
-   generic: {
-       theme: 'light'
-   }
-};
-
-window.pathfora.initializeWidgets([message1, message2], lyticsId, config);
-// Both message1 and message2 will be using ‘light’ color theme
+window.pathfora.initializeWidgets([message1, message2, message3], lyticsId, config);
 ```
