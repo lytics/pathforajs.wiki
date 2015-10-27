@@ -25,7 +25,7 @@ var w3 = new pathfora.Message({
    id: 'custom-widget',
    theme: 'custom',
    colors: {
-       background: "#fff"
+     background: "#fff"
    }
 });
 
@@ -47,23 +47,21 @@ Form and subscription widgets also have editable placeholders values:
 Form:
 ```javascript
 placeholders: {
-    name: "Name",
-    title: "Title",
-    email: "Email",
-    message: "Message"
+  name: "Name",
+  title: "Title",
+  email: "Email",
+  message: "Message"
 }
 ```
 
 Email:
 ```javascript
 placeholders: {
-    email: "Email"
+  email: "Email"
 }
 ```
 
 All widgets have an option to add an image to the description:
 ```javascript
-...
 image: "myimage.jpg",
-...
 ```
