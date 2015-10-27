@@ -40,7 +40,7 @@ var promoWidget = new pathfora.Message({
   header: "Welcome on my page",
   message: "Example message",
   okMessage: "Got it",
-  cancelMessage: "Not yet",
+  cancelShow: false,
 
   confirmAction: {
     name: "Confirm Action",
