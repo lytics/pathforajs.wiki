@@ -91,7 +91,6 @@ var promoWidget = new pathfora.Form({
     fieldBackground: "#fefefe"
   },
 
-  nameField: true,
   titleField: false,
   header: "Welcome to my page",
   msg: "Example message",
