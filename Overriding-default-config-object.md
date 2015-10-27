@@ -29,13 +29,11 @@ var config = {
   },
   message: {
     layout: "modal", // bar, slideout, button, inline
-    variant: "A",
-    cancelButton: true,
+    variant: "A"
   },
   subscription: {
     layout: "slideout", // modal, bar, button, inline
-    variant: "A",
-    placeholder: "Your Email"
+    variant: "A"
   },
   form: {
     layout: "folding", // modal, bar, button, inline
