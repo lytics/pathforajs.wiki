@@ -100,7 +100,7 @@ var promoWidget = new pathfora.Form({
 ```
 
 #### Social networks integration
-See [Social Networks Integration subsection](/Social-networks-integration.html).
+See [Social Networks Integration subsection](Social-networks-integration).
     
 ## Subscription
 Subscription widget allows user for submission of email addresses.
@@ -147,7 +147,7 @@ var promoWidget = new pathfora.Subscription({
 ```
 
 #### Social networks integration
-See [Social Networks Integration subsection](/Social-networks-integration.html).
+See [Social Networks Integration subsection](Social-networks-integration).
 
 
 ## SiteGate
@@ -206,7 +206,7 @@ var promoWidget = new pathfora.SiteGate({
 ```
 
 #### Social networks integration
-See [Social Networks Integration subsection](/Social-networks-integration.html).
+See [Social Networks Integration subsection](Social-networks-integration).
 
 ## Available layouts
 - Modal - Covering entire screen.
@@ -218,4 +218,4 @@ See [Social Networks Integration subsection](/Social-networks-integration.html).
 
 ## Display conditions
 
-See [Display Conditions subsection](/Display-conditions.html).
+See [Display Conditions subsection](Display-conditions).
