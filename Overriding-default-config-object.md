@@ -67,5 +67,5 @@ var message3 = new pathfora.Form({
 
 var lyticsId = 1234;
 
-window.pathfora.initializeWidgets([ message1, message2, message3 ], lyticsId, config);
+pathfora.initializeWidgets([ message1, message2, message3 ], lyticsId, config);
 ```

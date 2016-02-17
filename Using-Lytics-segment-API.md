@@ -54,5 +54,5 @@ var widgets = {
 
 var lyticsId = '1234';
 
-window.pathfora.initializeWidgets(widgets, lyticsId);
+pathfora.initializeWidgets(widgets, lyticsId);
 ```

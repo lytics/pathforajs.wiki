@@ -1,2 +1,2 @@
 # Overview
-Pathfora is javascript SDK for developers and marketers to embed custom widgets into their applications and websites. It allows using Lytics http://www.getlytics.com/ segment API for personalization of displayed content.
+Pathfora is javascript SDK for developers and marketers to embed custom widgets into their applications and websites. It allows using Lytics [http://www.getlytics.com/](http://www.getlytics.com/) segment API for personalization of displayed content.
