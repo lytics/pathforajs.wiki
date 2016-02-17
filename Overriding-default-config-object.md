@@ -6,18 +6,18 @@ Full configuration object:
 ```javascript
 var config = {
   generic: {
-    className: "pathfora",
-    header: "Welcome!",
-    theme: "custom",
+    className: 'pathfora',
+    header: 'Welcome!',
+    theme: 'custom',
     colors: {
       background: '#000',
-      header: "#fff",
-      text: "#fff",
-      close: "#888",
-      actionText: "#000",
-      actionBackground: "#fff",
-      cancelText: "#000",
-      cancelBackground: "#fff"
+      header: '#fff',
+      text: '#fff',
+      close: '#888',
+      actionText: '#000',
+      actionBackground: '#fff',
+      cancelText: '#000',
+      cancelBackground: '#fff'
     },
     displayConditions: {
       showOnInit: true,
@@ -28,24 +28,24 @@ var config = {
     }
   },
   message: {
-    layout: "modal", // bar, slideout, button, inline
-    variant: "A"
+    layout: 'modal', // [ bar, slideout, button, inline ]
+    variant: 'A'
   },
   subscription: {
-    layout: "slideout", // modal, bar, button, inline
-    variant: "A"
+    layout: 'slideout', // [ bar, slideout, button, inline ]
+    variant: 'A'
   },
   form: {
-    layout: "folding", // modal, bar, button, inline
-    variant: "A",
-    position: "left",
+    layout: 'folding', // [ bar, slideout, button, inline ]
+    variant: 'A',
+    position: 'left',
     nameField: true,
     titleField: false,
     placeholders: {
-      name: "Your Name",
-      title: "Your Title",
-      email: "Your Email",
-      message: "Your Message"
+      name: 'Your Name',
+      title: 'Your Title',
+      email: 'Your Email',
+      message: 'Your Message'
     }
   }
 };
@@ -54,18 +54,18 @@ var config = {
 Example usage:
 ```javascript
 var message1 = new pathfora.Message({
-   msg: "Example widget",
+   msg: 'Example widget',
 });
 
 var message2 = new pathfora.Subscription({
-   msg: "Example widget",
+   msg: 'Example widget',
 });
 
 var message3 = new pathfora.Form({
-   msg: "Example widget",
+   msg: 'Example widget',
 });
 
 var lyticsId = 1234;
 
-window.pathfora.initializeWidgets([message1, message2, message3], lyticsId, config);
+window.pathfora.initializeWidgets([ message1, message2, message3 ], lyticsId, config);
 ```

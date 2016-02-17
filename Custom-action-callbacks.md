@@ -2,18 +2,18 @@ User can specify custom javascript code which will be executed on cancel or conf
 
 ```javascript
 var modal = new pathfora.Message({
-  layout: "modal",
-  msg: "Click either button to trigger the callback.",
+  layout: 'modal',
+  msg: 'Click either button to trigger the callback.',
 
   confirmAction: {
-    name: "Modal Confirm button",
+    name: 'Modal Confirm button',
     callback: function() { 
       console.log('Confirm button clicked.');
     }
   },
 
   cancelAction: {
-    name: "Modal Cancel button",
+    name: 'Modal Cancel button',
     callback: function() { 
       console.log('Cancel button clicked.');
     }
