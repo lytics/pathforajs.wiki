@@ -18,7 +18,7 @@ This method will require you to create an Application in the Facebook Developers
 To add Google+ sign in button, use the integration method before initializing the widgets:
 
 ```js
-window.pathfora.integrateWithGoogle('{{ Google API ClientID }}');
+pathfora.integrateWithGoogle('{{ Google API ClientID }}');
 ```
 
 This method will require you to create an Application in the Google Developers section in order to accuire an AppClientId.
