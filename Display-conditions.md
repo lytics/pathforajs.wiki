@@ -83,3 +83,28 @@ displayConditions: {
 ```
 
 Requires cookies enabled.
+
+#### hideAfterAction (default: ignored)
+
+> Do not display the widget after a certain click action, set the number of actions to hide it after and/or the duration before showing it again.
+
+Condition accepts an `Object` with at least one of the necessary fields, `closed`, `cancel`, or `confirm`. Each of which is an object with fields `hideCount` and `duration` - measured in seconds:
+
+```js
+displayConditions: {
+  hideAfterAction: {
+    closed: {
+      hideCount: 3, // Do not hide permanently until the modal have been closed three times
+      duration: 604800 // After each close action, do not show the modal until a week later
+    },
+    confirm: {
+      hideCount: 1 // After the user has confirmed once, never show the modal again
+    },
+    cancel: {
+      duration: 1440 // After pressing the cancel button, don't show the modal again until a day later
+    }
+  }
+}
+```
+
+Requires cookies enabled.
